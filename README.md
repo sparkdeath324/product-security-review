@@ -2,13 +2,13 @@
 
 **A security review skill for Claude Code that asks what your product must refuse before it asks what could go wrong.**
 
-> An AI assistant over a company database answered "how many tables are there?" and sent staff the SQL behind every figure.
+> While building an AI assistant that answers staff questions from a company database, we found it would say how many tables the database had, and it returned the SQL behind every figure.
 >
-> Two security reviews had already passed it. Nothing was broken into. The reviewers were hunting for harm, and the product was doing something it was never meant to do.
+> It had already passed two of our own security reviews. Nothing was broken into. We were hunting for harm, and the product was doing something it was never meant to do.
 >
-> The owner noticed. The reviewers did not.
+> We caught it during the build, before release, so no user ever saw it. Our reviews had missed it.
 
-This skill is the method that would have caught it, written down, together with everything else that review round let through. Every line in it is there because leaving it out let something past a reviewer.
+This skill is the method that would have caught it in review, written down, together with everything else that review round let through. Every line in it is there because leaving it out let something past a reviewer.
 
 ## Two questions, in this order
 
@@ -128,7 +128,7 @@ Expect a long run. It starts your app locally, writes throwaway scripts in a scr
 
 - **Tried once.** One trial: a small assistant app for a bookshop's staff, written for the purpose, with 18 mistakes planted in it and a test suite that passed anyway. A fresh agent that was given only the skill and the app found all 18, and two real problems nobody had planted. The edits made after that trial were not tried again, and no run was made without the skill for comparison, so the trial shows that the method is followed, not how much it adds. The sample app is not published here.
 - **A first pass.** It does not replace a professional penetration test for a product that holds sensitive data.
-- **Shaped by where it came from.** The lessons are from one real product: an AI assistant over a SQL database, a desktop app, and a service with its own updater. It is strongest on products that look like that.
+- **Shaped by where it came from.** The lessons are from one real product, reviewed while we were building it: an AI assistant over a SQL database, a desktop app, and a service with its own updater. It is strongest on products that look like that.
 - **Local only.** It runs things against a local copy with scratch data, never against production. If your environment refuses a step, it lists that step as not run and does not work around it.
 - **It reads, it does not fix.** The output is a report.
 
