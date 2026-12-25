@@ -1,0 +1,10 @@
+{
+  "name": "product-security-review",
+  "description": "Security review that starts from what the product is for and what it must refuse, then looks for what could do harm.",
+  "version": "0.1.0",
+  "author": { "name": "Preet S", "url": "https://github.com/sparkdeath324" },
+  "homepage": "https://github.com/sparkdeath324/product-security-review",
+  "repository": "https://github.com/sparkdeath324/product-security-review",
+  "license": "MIT",
+  "keywords": ["security", "security-review", "audit", "threat-model", "ai-assistant"]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "sparkdeath324",
+  "owner": { "name": "Preet S" },
+  "plugins": [
+    {
+      "name": "product-security-review",
+      "source": "./",
+      "description": "Security review that starts from what the product is for and what it must refuse, then looks for what could do harm."
+    }
+  ]
+}
